@@ -1,0 +1,11 @@
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\bin\Debug\net8.0\MonApp.Core.deps.json
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\bin\Debug\net8.0\MonApp.Core.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\bin\Debug\net8.0\MonApp.Core.pdb
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.AssemblyInfoInputs.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.AssemblyInfo.cs
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\refint\MonApp.Core.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\MonApp.Core.pdb
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Core\obj\Debug\net8.0\ref\MonApp.Core.dll

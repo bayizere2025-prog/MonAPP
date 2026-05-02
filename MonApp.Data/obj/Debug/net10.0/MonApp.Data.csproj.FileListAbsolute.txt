@@ -1,0 +1,17 @@
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Data.deps.json
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Data.runtimeconfig.json
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Data.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Data.pdb
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Core.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\bin\Debug\net10.0\MonApp.Core.pdb
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.csproj.AssemblyReference.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.AssemblyInfoInputs.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.AssemblyInfo.cs
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.csproj.CoreCompileInputs.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.D.48371F54.Up2Date
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\refint\MonApp.Data.dll
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.pdb
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\MonApp.Data.genruntimeconfig.cache
+C:\Users\Christine Bayizere\Documents\MonAPP\MonApp.Data\obj\Debug\net10.0\ref\MonApp.Data.dll
